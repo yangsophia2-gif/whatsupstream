@@ -8,3 +8,33 @@ html,body{max-width:100%;overflow-x:hidden}header{display:grid;grid-template-col
 @media(max-width:760px){header{height:auto;display:flex;flex-wrap:wrap;padding:12px 5%;gap:10px}.brand{font-size:25px;gap:10px}.brand svg{width:40px;height:45px}.brand small{font-size:9px}nav{width:100%;flex-wrap:wrap;justify-content:flex-start;gap:12px;font-size:12px}nav a{padding:5px 0}.project-button{display:none}.hero{height:auto;min-height:490px;padding:28px 6% 210px;background-image:linear-gradient(180deg,#03263e 0%,#052f48 43%,transparent 76%),url('aquarium-reference.jpg');background-size:100% 100%,100% auto;background-position:center,bottom center}.hero-copy{max-width:100%}.hero h1{font-size:clamp(34px,7vw,55px)}.hero .tagline{font-size:22px}.hero p:not(.tagline){font-size:16px;margin:12px 0}.gold{width:90px;height:5px;margin:15px 0}.hero .button,.feature-grid .button{font-size:14px;padding:12px 18px}.wave{height:35px}.home-content{padding:12px 4% 24px}.quick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile{padding:12px;gap:9px;min-height:110px}.tile svg{width:32px}.tile strong{font-size:15px}.tile small{font-size:12px}.tile b{font-size:18px}.feature-grid{grid-template-columns:1fr;gap:12px;margin-top:18px}.feature-grid article{min-height:210px;padding:20px}.feature-grid h2{font-size:26px}.feature-grid p{font-size:16px}.latest small{font-size:12px}}
 
 body{font-family:Nunito,"Avenir Next",system-ui,sans-serif}nav a:first-child{box-shadow:none}nav a[aria-current="page"]{box-shadow:0 3px #ff8500}.hero{isolation:isolate;overflow:hidden;background:#052b43}.hero:after{content:"";position:absolute;inset:0 0 0 34%;z-index:-2;background:url('aquarium-reference.jpg') right center/auto 100% no-repeat;mask-image:linear-gradient(90deg,transparent 0%,transparent 27%,#000 48%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,transparent 27%,#000 48%)}.hero:before{z-index:-1}.wave{display:block;bottom:-1px;height:5.2vw;z-index:2}.hero-copy{z-index:3}.inner-page{min-height:75vh}.page-banner{padding:24px 5.8%;background:#062d49;color:white;font-weight:700}.page-banner a{text-decoration:underline}.inner-page .detail{max-width:1300px;margin:auto}.overview{background:radial-gradient(ellipse at 100% 130%,#147da7 0%,#147da7 30%,transparent 30.5%),linear-gradient(110deg,#03243e,#064f76)}@media(max-width:760px){.hero:after{inset:40% 0 0;background-size:cover;background-position:center;mask-image:linear-gradient(180deg,transparent,#000 38%);-webkit-mask-image:linear-gradient(180deg,transparent,#000 38%)}.wave{height:45px}.hero{padding-bottom:240px}}
+
+/* What's UpStream refresh: warm scientific identity, zebrafish focus, clearer live entry point */
+:root{--ink:#092e50;--ocean:#073b5b;--sky:#dceef7;--coral:#f28a38;--paper:#fbfcfa}
+body{background:var(--paper);color:var(--ink);font-family:"Nunito","Avenir Next",system-ui,sans-serif}
+header{background:#f8fbfc;border-bottom:1px solid #d9e8ee}
+.brand{letter-spacing:-.035em}
+.brand small{font-weight:700;color:#52758a}
+nav a{font-weight:800}
+.hero{background-color:#062b45}
+.hero h1{letter-spacing:-.045em;text-shadow:0 2px 14px #001b2c55}
+.hero .tagline{font-weight:700;color:#d7edf7}
+.gold{background:#f5b64c}
+.wave{height:5.8vw;min-height:34px;max-height:76px}
+.home-content{padding-top:1.2vw}
+.live-link{min-height:130px;margin:0 0 1.5vw;background:linear-gradient(105deg,#063653,#0a6485);border:1px solid #2b7897;color:#fff;box-shadow:0 10px 28px #052d4820}
+.live-link svg{color:#a8dff0;width:66px}
+.live-link strong{font-size:clamp(23px,2vw,32px)}
+.live-link small{font-size:clamp(14px,1.1vw,17px);color:#d7edf7}
+.live-link b{color:#ffc46b;font-size:32px}
+.quick{margin-top:0}
+.tile{background:#edf6f9;border-color:#d4e8ef}
+.tile:hover{background:#e1f1f7}
+.feature-grid{margin-top:1.6vw}
+.inner-page .detail{padding-top:42px;padding-bottom:56px}
+.page-banner{background:linear-gradient(100deg,#062d49,#0b5875)}
+.camera>div{background:linear-gradient(145deg,#082d48,#14516b);border:1px solid #3d7790;min-height:170px}
+.camera>div span{font-weight:800;letter-spacing:.03em;color:#f7c77d}
+.camera h3{font-size:22px}
+.detail>p{max-width:780px;font-size:17px;line-height:1.7}
+@media(max-width:760px){.live-link{margin-bottom:14px;min-height:112px}.live-link svg{width:42px}.live-link strong{font-size:20px}.wave{height:40px}}
